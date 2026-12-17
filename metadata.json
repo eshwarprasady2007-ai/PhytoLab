@@ -1,0 +1,6 @@
+{
+  "name": "PhytoLab",
+  "description": "Clinical plant pathology and foliar disease detection workstation powered by botanical vision analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
