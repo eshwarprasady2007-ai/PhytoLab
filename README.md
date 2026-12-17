@@ -134,3 +134,114 @@ Activate it on Windows:
 
 ```powershell
 .\.venv\Scripts\Activate.ps1
+```
+
+Activate it on Linux/macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Configure Environment Variables
+
+Create your environment file:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+Configure the required values in `.env`.
+
+Example:
+
+```env
+FLASK_SECRET_KEY=your_secret_key
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Keep your API keys private. Never commit your actual `.env` file to GitHub.
+
+### 6. Run the Application
+
+```bash
+python run.py
+```
+
+Open your browser and visit:
+
+```text
+http://127.0.0.1:5000
+```
+
+## 🐳 Docker Deployment
+
+Build the Docker image:
+
+```bash
+docker build -t phytolab .
+```
+
+Run the container:
+
+```bash
+docker run --rm -p 7860:7860 phytolab
+```
+
+## 🧪 Testing
+
+Run the test suite:
+
+```bash
+python -m pytest -q
+```
+
+Run tests with coverage:
+
+```bash
+python -m pytest --cov=app --cov-report=term-missing
+```
+
+## 🎯 Project Objectives
+
+- Make plant disease identification easier and faster.
+- Support farmers with AI-powered agricultural insights.
+- Encourage early detection of crop diseases.
+- Reduce potential agricultural losses through timely awareness.
+- Apply Artificial Intelligence to real-world agricultural challenges.
+- Explore practical applications of computer vision and deep learning.
+
+## 🔮 Future Enhancements
+
+- 📱 Android mobile application.
+- 🌦️ Weather-based disease risk prediction.
+- 🗺️ Location-based crop disease alerts.
+- 🗣️ Voice-based agricultural assistant.
+- 🇮🇳 Regional language support for Indian farmers.
+- 📈 Crop health monitoring dashboard.
+- 🧠 Improved disease detection using advanced deep learning models.
+- 🌾 Personalized recommendations based on crop type and location.
+- 📊 Agricultural analytics and disease outbreak monitoring.
+
+## 👨‍💻 Developer
+
+**Eshwar Prasad**
+
+GitHub: [@eshwarprasady2007-ai](https://github.com/eshwarprasady2007-ai)
+
+Project Repository: [PhytoLab](https://github.com/eshwarprasady2007-ai/PhytoLab)
+
+## 📜 License
+
+This project is developed for educational, research, and agricultural technology purposes. Refer to the repository's license for usage and distribution terms.
+
+---
+
+⭐ If you find PhytoLab useful, consider giving this repository a star!
+
+**PhytoLab – Smart AI for Healthier Crops and Better Agriculture.**
